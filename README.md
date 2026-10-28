@@ -22,3 +22,11 @@ The Snake River Piano and Wayfinder Creative logos are packaged in `assets/`. Th
 Piano Lab costs $65/month and is for ages 6–18. After-school options serve families in the Blackfoot and Snake River School Districts; morning classes are offered for homeschool families. The exact timetable is intentionally not published pending confirmation.
 
 The footer credits Wayfinder Creative and links to https://wayfindercreative.net/.
+
+## GHL form loading update (October 24, 2026)
+
+Changed only the GoHighLevel iframe from `loading="lazy"` to `loading="eager"` so the contact form can begin loading without waiting for the visitor to scroll down. The instructor portrait remains lazy-loaded. Form behavior and submission handling are otherwise unchanged.
+
+
+## Legal & Compliance pages (October 28, 2026)
+Added `/privacy-policy/`, `/terms-of-service/`, `/sms-policy/`, `/anti-spam/` and a four-link footer column. Added a policy notice beneath the existing GHL iframe. The form embed remains unchanged; any opt-in checkbox and automated SMS workflows must be configured and tested within GHL. Confirm actual tracking practices and legal entity status before relying on the policy text. These pages are business-specific drafts, not legal approval.
