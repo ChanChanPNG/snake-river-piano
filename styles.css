@@ -23,18 +23,20 @@
 /* Studio blog */
 .journal {padding-block:clamp(42px,6vw,86px) 90px}
 .journal h1 {max-width:none;font-size:clamp(40px,5vw,70px);margin:18px 0 36px;text-wrap:balance}
-.post-card {display:grid;grid-template-columns:46% 1fr;background:var(--paper);border:1px solid var(--line);margin-bottom:30px}
+.post-card {display:grid;max-width:590px;grid-template-columns:35% 1fr;background:var(--paper);border:1px solid var(--line);margin-bottom:30px}
 .post-cover {position:relative;background:var(--forest);overflow:hidden}
-.post-summary {padding:clamp(28px,5vw,70px)}
-.journal h2 {font-size:clamp(30px,3.3vw,46px);line-height:1.12;margin:20px 0 16px}
+.post-summary {padding:18px 20px}
+.journal .post-summary h2 {font-size:21px;letter-spacing:-.6px;line-height:1.16;margin:10px 0}
+.journal .post-summary p {font-size:14px;line-height:1.45;margin-bottom:10px}
+.post-summary .eyebrow {letter-spacing:1.5px}
 .post-card:hover h2,.post-card:focus-visible h2 {color:var(--olive)}
 .journal p {font-size:17px;line-height:1.8;color:#505b50;margin-bottom:24px}
 .reading {max-width:780px}
 .reading article {margin:42px 0 32px}
 .reading h1 {font-size:clamp(38px,5vw,58px)}
 .reading h2 {font-size:30px;margin-top:36px;letter-spacing:-.7px}
-@media(max-width:720px){
+@media(max-width:560px){
   .post-card {grid-template-columns:1fr}
-  .post-cover {aspect-ratio:2/1}
-  .post-summary {padding:26px 22px 34px}
+  .post-cover {aspect-ratio:3.2/1}
+  .post-summary {padding:16px 16px 20px}
 }
